@@ -18,6 +18,13 @@
 
 ### Boot.dev -- Build a BookBot in Python Certificate (Aug 2026)
 [![Boot.dev Build a BookBot in Python certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/9fe5b856-a39f-4f42-be55-c5687eaabcef.jpeg?v=1786107174)](https://www.boot.dev/certificates/9fe5b856-a39f-4f42-be55-c5687eaabcef)
+
+</br> 
+
+### Boot.dev -- Learn Object Oriented Programming in Python Certificate (Aug 2026)
+[![Boot.dev Learn Object Oriented Programming in Python certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/4fcdd374-3421-4347-ba68-101a2815183a.jpeg?v=1787142948)](https://www.boot.dev/certificates/4fcdd374-3421-4347-ba68-101a2815183a)
+
+
 <!--
 **MiriamFernandes97/MiriamFernandes97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
