@@ -24,6 +24,32 @@
 ### Boot.dev -- Learn Object Oriented Programming in Python Certificate (Aug 2026)
 [![Boot.dev Learn Object Oriented Programming in Python certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/4fcdd374-3421-4347-ba68-101a2815183a.jpeg?v=1787142948)](https://www.boot.dev/certificates/4fcdd374-3421-4347-ba68-101a2815183a)
 
+</br> 
+
+### Code First Girls -- Python Coding Kickstarter (Nov 2026)
+[CFG_Python Coding Kickstarter Certificate - Miriam Laura Fernandes.pdf](https://github.com/user-attachments/files/35883897/CFG_Python.Coding.Kickstarter.Certificate.-.Miriam.Laura.Fernandes.pdf)
+
+</br> 
+
+### Code First Girls -- Tech Taster : Intro to Coding (Nov 2026)
+[CFG_Tech_Taster_Intro_to_Coding_Certificate - Miriam Laura Fernandes.pdf](https://github.com/user-attachments/files/35883990/CFG_Tech_Taster_Intro_to_Coding_Certificate.-.Miriam.Laura.Fernandes.pdf)
+
+</br> 
+
+### Boot.dev -- Learn SQL Certificate (Nov 2026)
+<img width="900" height="550" alt="bootdev_certificate_SQL_LinkedIn" src="https://github.com/user-attachments/assets/afa818ee-05ca-4575-9f6b-99bbe7345eba" />
+
+</br> 
+
+### Boot.dev -- Learn Functional Programming in Python Certificate (Nov 2026)
+<img width="900" height="550" alt="bootdev_certificate_Learn_Functional_Programming_in_Python_LinkedIn" src="https://github.com/user-attachments/assets/f1e0ba3e-5458-4ad7-b8d0-88d316e12a7e" />
+
+</br> 
+
+### Code First Girls -- Data & SQL Coding Kickstarter (Nov 2026)
+[CFG_Data&SQL_Coding_Kickstarter_Certificate - Miriam Laura Fernandes.pdf](https://github.com/user-attachments/files/35884028/CFG_Data.SQL_Coding_Kickstarter_Certificate.-.Miriam.Laura.Fernandes.pdf)
+
+</br> 
 
 <!--
 **MiriamFernandes97/MiriamFernandes97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
