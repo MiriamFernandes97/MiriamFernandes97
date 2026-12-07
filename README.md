@@ -27,12 +27,12 @@
 </br> 
 
 ### Code First Girls -- Python Coding Kickstarter (Nov 2026)
-[CFG_Python Coding Kickstarter Certificate - Miriam Laura Fernandes.pdf](https://github.com/user-attachments/files/35883897/CFG_Python.Coding.Kickstarter.Certificate.-.Miriam.Laura.Fernandes.pdf)
+<img width="3505" height="2480" alt="CFG_Python Coding Kickstarter Certificate Image - Miriam Laura Fernandes" src="https://github.com/user-attachments/assets/7ee60371-d77a-4388-a7c1-d95d16c58b42" />
 
 </br> 
 
 ### Code First Girls -- Tech Taster : Intro to Coding (Nov 2026)
-[CFG_Tech_Taster_Intro_to_Coding_Certificate - Miriam Laura Fernandes.pdf](https://github.com/user-attachments/files/35883990/CFG_Tech_Taster_Intro_to_Coding_Certificate.-.Miriam.Laura.Fernandes.pdf)
+<img width="3505" height="2480" alt="CFG_Tech_Taster_Intro_to_Coding_Certificate Image - Miriam Laura Fernandes" src="https://github.com/user-attachments/assets/5057b554-b1dc-4025-ab11-8d261eb9f176" />
 
 </br> 
 
@@ -47,7 +47,7 @@
 </br> 
 
 ### Code First Girls -- Data & SQL Coding Kickstarter (Nov 2026)
-[CFG_Data&SQL_Coding_Kickstarter_Certificate - Miriam Laura Fernandes.pdf](https://github.com/user-attachments/files/35884028/CFG_Data.SQL_Coding_Kickstarter_Certificate.-.Miriam.Laura.Fernandes.pdf)
+<img width="3505" height="2480" alt="CFG_Data SQL_Coding_Kickstarter_Certificate Image - Miriam Laura Fernandes" src="https://github.com/user-attachments/assets/96aced33-9128-43e3-b7a0-d8e46c007a62" />
 
 </br> 
 
